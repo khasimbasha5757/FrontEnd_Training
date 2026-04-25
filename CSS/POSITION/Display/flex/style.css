@@ -1,0 +1,20 @@
+.container{
+    height:800px;
+    /* width:800px; */
+    background-color: gray;
+    display: grid;
+    padding:20px;
+    align-items: center;
+    /* text-align: center; */
+    justify-content: center;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    align-content: center;
+}
+.box{
+    height: 40px;
+    width:100px;
+    background-color: chartreuse;
+    box-shadow: 4px 4px 4px rgb(225, 227, 230);
+
+}

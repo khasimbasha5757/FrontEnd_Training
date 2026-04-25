@@ -1,0 +1,35 @@
+div{
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin:350px;
+    margin-left: 500px;
+    padding: 10px;
+    line-height: 25px;
+    background-color: rgb(53, 51, 51);
+    color:white;
+}
+.but{
+    padding: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    line-height: 25px;
+     background-color: rgb(53, 51, 51);
+     color:white
+}
+#one{
+    padding-left: 90px;
+    padding-right: 90px;
+}
+#three{
+    padding-left: 83px;
+    padding-right: 83px;    
+}
+#four{
+    padding-left: 87px;
+    padding-right: 87px;    
+}
+#five{
+    padding-left: 78px;
+    padding-right: 78px;    
+}

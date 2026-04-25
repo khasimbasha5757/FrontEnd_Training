@@ -1,0 +1,17 @@
+/* div{
+    background-color: aqua;
+    color: red;
+    height:80px;
+    width: 100px;
+    padding-top: 30px;
+} */
+
+.dark{
+    background-color: black;
+    color: whitesmoke;
+}
+
+.light{
+background-color: white;
+color: black;
+}

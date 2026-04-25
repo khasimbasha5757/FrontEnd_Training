@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us page</title>
+    <link rel="stylesheet" href="resume.css">
+</head>
+<body>
+
+    
+        
+
+        <form>
+        <p><strong>Contact Us</strong></p>
+          <div class="flname">
+             <div class="fname"> <label for="FirstName">First Name *</label>
+            <input type="text" id="FirstName" required>  </div>
+          <div class="lname">  <label for="LastName">Last Name *</label>
+            <input type="text" id="LastName" required></div>
+        </div>
+            <br><br>
+
+            <label for="Email">Email Address *</label><br>
+            <input type="email" id="Email" required>
+
+            <br><br>
+
+            <label>Query Type *</label><br>
+            <input type="radio" name="gen" id="general" required>
+            <label for="general">General Enquiry</label>
+
+            <input type="radio" name="gen" id="support">
+            <label for="support">Support Request</label>
+
+            <br><br>
+
+            <label for="Message">Message *</label><br>
+            <textarea id="Message" required></textarea>
+
+            <br><br>
+
+            <input type="checkbox" id="consent" required>
+            <label for="consent">I consent to being contacted by the team *</label>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+</body>
+</html>

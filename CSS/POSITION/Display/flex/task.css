@@ -1,0 +1,17 @@
+nav{
+    background-color: antiquewhite;
+    padding:30px;
+    display: flex;
+    height: 100px;
+    flex-direction: row;
+    justify-content: space-between;
+    word-spacing: 50px;
+    
+}
+ nav img{
+    /* height:20px; */
+    /* width:100px; */
+    /* background-color: aqua; */
+   background-color: aquamarine; 
+
+    }

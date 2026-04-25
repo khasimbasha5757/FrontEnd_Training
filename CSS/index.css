@@ -1,0 +1,174 @@
+/* h3{
+    color: orange;
+} */
+
+/* selectors */
+/* simple selectors */
+/* universal selector ==>target entire page */
+/* *{
+    background-color: brown;
+    color: greenyellow;
+} */
+/* using id */
+/* #head2{
+    background-color: green;
+    color: blueviolet;
+} */
+
+/* using class  red color will be only for how are you because for good afternoon id is applied so it has more value*/
+/* .head{
+    background-color: red;
+    color: aliceblue;
+} */
+
+/* using tagname */
+/* h2{
+    background-color: yellow;
+    color: black;
+} */
+
+/* grouping selector */
+/* h2,p,h4{
+    background-color: palegreen;
+    color: black;
+} */
+
+/* #head2,.head3   work on thiss
+{
+  background-color: palevioletred;
+  column-rule: green;
+} */
+/* universal selector==>entire thing ==>top of css==>using "*" */
+
+
+/* combinator selector */
+/* descendant selector */
+/* div p{
+    background-color: forestgreen;
+    color: fuchsia;
+} */
+
+/* child selector */
+/* div>h5{
+    background-color: brown;
+    color: bisque;
+} */
+/* Adjsent sibling selector */
+/* h3+p{
+    background-color: rebeccapurple;
+    color: aqua;
+} */
+/* general sibling selector */
+/* h2 ~p{
+    background-color: firebrick;
+    color:bisque;
+} */
+
+/* pseudo class selector */
+ /* a:link{
+    color:brown;
+ }
+ a:visited{
+    color:green
+ }
+ a:active{
+    color:yellow;
+ } */
+  /* input:focus{
+    background-color: grey;
+    color:chartreuse;
+  }
+input:checked{
+    accent-color:green ;
+    /* color:yellow; */
+
+/*}
+input:disabled{
+    background-color: rgb(236,185,185);
+} */
+    /* .first{
+        color: orange;
+    }
+    #first{
+        color:aqua;
+    }
+    .third{
+        color:greenyellow
+    }
+    #forth{
+        color:red;
+    } */
+
+    /* Pseudo element selector */
+ 
+    /* p::first-line{
+        color:red;
+    } */
+     /* h1::before{
+        content:'😊';
+     }
+     h1::after{
+        content:'😒';
+     }
+        h1::first-letter{
+        font-size:40px;
+        color:aqua;
+    }
+    p::selection{
+        background-color: aqua;
+    }
+
+    li::marker{
+        content:'🌟'
+    }
+    input::placeholder{
+        color:red;
+    } */
+    /* div{
+        height:200px;
+        width:600px; 
+        background-color:brown;
+        font-size:40px;
+    } */
+
+    /* main{
+        height:200px;
+        width:200px;
+        background-color: yellow;
+        font-size: 2em;
+    } */
+     /* *{
+        margin:0;
+        padding: 0;
+        box-sizing: border-box;
+     }
+     div{
+        height: 100vh;
+        width:100vw;
+        background-color: grey;
+     }
+    button{
+        font-size:400px;
+        background-color:lightblue;
+        color:palevioletred;
+        margin:100px;
+        border:15px solid red;
+        padding:20px;
+     }
+     article{
+        height: 100px;
+        width:100px;
+        background-color: yellowgreen;
+        margin:auto;
+         } */
+
+         div{
+            height:50px;
+            width:50px;
+            background-color:bisque;
+            border-radius: 50%;
+            border:10px solid black;
+            padding:10px;
+            margin:100px;
+            text-align: center;
+        }
